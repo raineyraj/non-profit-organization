@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Non Profit Organization</title>
+<style>
+body{font-family:Arial;margin:0;padding:0;}
+header{background:#0d47a1;color:#fff;padding:10px;text-align:center;}
+section{padding:20px;}
+img{width:100%;max-width:250px;border-radius:10px;margin:10px 0;display:block;}
+.btn{padding:8px 15px;background:#ffca28;border:none;border-radius:5px;}
+.card{background:#f1f1f1;padding:15px;margin:10px 0;border-radius:8px;}
+footer{background:#0d47a1;color:#fff;text-align:center;padding:10px;margin-top:20px;}
+</style>
+</head>
+<body>
+
+<header>
+<h2>Helping Hands Foundation</h2>
+</header>
+
+<section>
+<h3>About Us</h3>
+<img src="https://images.pexels.com/photos/6646911/pexels-photo-6646911.jpeg?auto=compress&cs=tinysrgb&w=200">
+<p>We are a non-profit organization working for education, food support and healthcare for poor communities.</p>
+</section>
+
+<section>
+<h3>Our Programs</h3>
+
+<div class="card">
+<img src="https://images.pexels.com/photos/3184306/pexels-photo-3184306.jpeg?auto=compress&cs=tinysrgb&w=200">
+• Free Education Classes
+</div>
+
+<div class="card">
+<img src="https://images.pexels.com/photos/699520/pexels-photo-699520.jpeg?auto=compress&cs=tinysrgb&w=200">
+• Food Distribution
+</div>
+
+<div class="card">
+<img src="https://images.pexels.com/photos/5207097/pexels-photo-5207097.jpeg?auto=compress&cs=tinysrgb&w=200">
+• Health Check-up Camps
+</div>
+
+</section>
+
+<section>
+<h3>Donate</h3>
+<img src="https://images.pexels.com/photos/6591160/pexels-photo-6591160.jpeg?auto=compress&cs=tinysrgb&w=200">
+<input id="amt" type="number" placeholder="Enter Amount">
+<button class="btn" onclick="donate()">Donate</button>
+<p id="msg"></p>
+</section>
+
+<section>
+<h3>Contact Us</h3>
+<img src="https://images.pexels.com/photos/3184405/pexels-photo-3184405.jpeg?auto=compress&cs=tinysrgb&w=200">
+<p>Email: help@ngo.org</p>
+<p>Phone: +91 9876543210</p>
+</section>
+
+<footer>
+© 2025 Helping Hands Foundation
+</footer>
+
+<script>
+function donate(){
+ let a=document.getElementById("amt").value;
+ if(a>0) document.getElementById("msg").innerText="Thank you for donating ₹"+a+"!";
+ else document.getElementById("msg").innerText="Enter a valid amount.";
+}
+</script>
+
+</body>
+</html>
